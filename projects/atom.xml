@@ -3,11 +3,160 @@
   <title>Projects</title>
   <link href="https://srikanthperinkulam.com/projects/" rel="self"/>
   <link href="https://srikanthperinkulam.com/" />
-  <updated>2026-11-28T21:47:18Z</updated>
+  <updated>2026-11-29T08:12:41Z</updated>
   <id>https://srikanthperinkulam.com/projects/</id>
 
 <entry>
-  <title>The Model Railroad</title>
+  <title>🤸‍♂️ Fitter Flatter Faster</title>
+  <link href="https://srikanthperinkulam.com/projects/fitter-flatter-faster/" />
+  <id>https://srikanthperinkulam.com/projects/fitter-flatter-faster/</id>
+  <updated>0001-01-01T00:00:00Z</updated>
+  <published>0001-01-01T00:00:00Z</published>
+
+  <summary> May 15, 2026 4:22 PM I&amp;rsquo;ve never had a consistent workout regimen until now. 2026 has been a huge pivot in the right direction.. Fitter and Flatter in five! </summary>
+
+ 
+
+
+
+
+
+
+
+
+
+<content type="html"><![CDATA[<article class="timeline-entry">
+
+  <div class="timeline-date">
+
+    <time>
+      May 15, 2026
+    </time>
+
+    
+      <span>4:22 PM</span>
+    
+
+  </div>
+
+  <div class="timeline-rail">
+    <span class="timeline-dot"></span>
+  </div>
+
+  <div class="timeline-content">
+
+    I&rsquo;ve never had a consistent workout regimen until now. 2026 has been a huge pivot in the right direction.. <a href="https://srikanthperinkulam.com/2026/05/15/fitter-and-flatter-in-five/">Fitter and Flatter in five!</a>
+
+  </div>
+
+</article>
+
+ <a href="https://srikanthperinkulam.com/projects/fitter-flatter-faster/#note-1">🔗</a></p>]]></content>
+
+</entry>
+
+<entry>
+  <title>🖼️ Digital Photoframe</title>
+  <link href="https://srikanthperinkulam.com/projects/digital-display/" />
+  <id>https://srikanthperinkulam.com/projects/digital-display/</id>
+  <updated>0001-01-01T00:00:00Z</updated>
+  <published>0001-01-01T00:00:00Z</published>
+
+  <summary> December 5, 2025 4:22 PM Tom’s post nudged me to revive my Digital photo frame that I set up last year. Turned it on this morning and it lit up like it was setup a minute ago. Love it! Took me a minute though to figure out how I’d initially set it up since I missed documenting it then. So here’s a quick note for posterity&amp;hellip; Arzopa! December 1, 2025 3:18 PM Generated / updated the Arzopa tags for my photos in Digikam and refreshed the Digital frame. Need to document this setup better for my future-self. May 23, 2024 5:45 PM Used the spare RPI3 I salvaged from the NCP migration and made a decent digital photo frame. Ever since I consolidated all my photos, I’ve been wanting to setup a digital frame that would take us back in time on command. Some version of ‘On this day’ – but for photos. I think I have a solution that is close to what I had in mind. The photos are currently on a USB drive synced from my Nextcloud server via a cron job. I still need to work out how I choose what photos get displayed when. But so far, I am pretty happy with how this has turned out. </summary>
+
+ 
+
+
+
+
+
+
+
+
+
+<content type="html"><![CDATA[<p><article class="timeline-entry">
+
+  <div class="timeline-date">
+
+    <time>
+      December 5, 2025
+    </time>
+
+    
+      <span>4:22 PM</span>
+    
+
+  </div>
+
+  <div class="timeline-rail">
+    <span class="timeline-dot"></span>
+  </div>
+
+  <div class="timeline-content">
+
+    Tom’s post nudged me to revive my Digital photo frame that I set up last year. Turned it on this morning and it lit up like it was setup a minute ago. Love it! Took me a minute though to figure out how I’d initially set it up since I missed documenting it then. So here’s a quick note for posterity&hellip; <a href="https://srikanthperinkulam.com/2025/12/05/arzopa/">Arzopa!</a>
+
+  </div>
+
+</article>
+
+<article class="timeline-entry">
+
+  <div class="timeline-date">
+
+    <time>
+      December 1, 2025
+    </time>
+
+    
+      <span>3:18 PM</span>
+    
+
+  </div>
+
+  <div class="timeline-rail">
+    <span class="timeline-dot"></span>
+  </div>
+
+  <div class="timeline-content">
+
+    Generated / updated the Arzopa tags for my photos in Digikam and refreshed the Digital frame. Need to document this setup better for my future-self.
+
+  </div>
+
+</article>
+
+<article class="timeline-entry">
+
+  <div class="timeline-date">
+
+    <time>
+      May 23, 2024
+    </time>
+
+    
+      <span>5:45 PM</span>
+    
+
+  </div>
+
+  <div class="timeline-rail">
+    <span class="timeline-dot"></span>
+  </div>
+
+  <div class="timeline-content">
+
+    Used the spare RPI3 I salvaged from the NCP migration and made a decent digital photo frame. Ever since I consolidated all my photos, I’ve been wanting to setup a digital frame that would take us back in time on command. Some version of ‘On this day’ – but for photos. I think I have a solution that is close to what I had in mind. The photos are currently on a USB drive synced from my Nextcloud server via a cron job. I still need to work out how I choose what photos get displayed when. But so far, I am pretty happy with how this has turned out.
+
+  </div>
+
+</article>
+ <a href="https://srikanthperinkulam.com/projects/digital-display/#note-1">🔗</a></p>]]></content>
+
+</entry>
+
+<entry>
+  <title>🚂 The Model Railroad</title>
   <link href="https://srikanthperinkulam.com/projects/model-railroad/" />
   <id>https://srikanthperinkulam.com/projects/model-railroad/</id>
   <updated>0001-01-01T00:00:00Z</updated>
@@ -46,7 +195,9 @@
 
   <div class="timeline-content">
 
-    Was finally able to source some white paint in a library here. Switched the coconut tree trunks to grey and added a few more coconut trees.
+    <img loading="lazy"  src="https://srikanthperinkulam.com/daynote/0001/01/images/20261129Coco.png" alt=""  />
+
+Was finally able to source some white paint in a library here. Switched the coconut tree trunks to grey and added a few more coconut trees.
 
   </div>
 
@@ -400,155 +551,6 @@ Also just noticed today that I made the beams on this platform a bit too high. Y
 </article>
 
  <a href="https://srikanthperinkulam.com/projects/model-railroad/#note-17">🔗</a></p>]]></content>
-
-</entry>
-
-<entry>
-  <title>Fitter Flatter Faster</title>
-  <link href="https://srikanthperinkulam.com/projects/fitter-flatter-faster/" />
-  <id>https://srikanthperinkulam.com/projects/fitter-flatter-faster/</id>
-  <updated>0001-01-01T00:00:00Z</updated>
-  <published>0001-01-01T00:00:00Z</published>
-
-  <summary> May 15, 2026 4:22 PM I&amp;rsquo;ve never had a consistent workout regimen until now. 2026 has been a huge pivot in the right direction.. Fitter and Flatter in five! </summary>
-
- 
-
-
-
-
-
-
-
-
-
-<content type="html"><![CDATA[<article class="timeline-entry">
-
-  <div class="timeline-date">
-
-    <time>
-      May 15, 2026
-    </time>
-
-    
-      <span>4:22 PM</span>
-    
-
-  </div>
-
-  <div class="timeline-rail">
-    <span class="timeline-dot"></span>
-  </div>
-
-  <div class="timeline-content">
-
-    I&rsquo;ve never had a consistent workout regimen until now. 2026 has been a huge pivot in the right direction.. <a href="https://srikanthperinkulam.com/2026/05/15/fitter-and-flatter-in-five/">Fitter and Flatter in five!</a>
-
-  </div>
-
-</article>
-
- <a href="https://srikanthperinkulam.com/projects/fitter-flatter-faster/#note-1">🔗</a></p>]]></content>
-
-</entry>
-
-<entry>
-  <title>Digital Photoframe</title>
-  <link href="https://srikanthperinkulam.com/projects/digital-display/" />
-  <id>https://srikanthperinkulam.com/projects/digital-display/</id>
-  <updated>0001-01-01T00:00:00Z</updated>
-  <published>0001-01-01T00:00:00Z</published>
-
-  <summary> December 5, 2025 4:22 PM Tom’s post nudged me to revive my Digital photo frame that I set up last year. Turned it on this morning and it lit up like it was setup a minute ago. Love it! Took me a minute though to figure out how I’d initially set it up since I missed documenting it then. So here’s a quick note for posterity&amp;hellip; Arzopa! December 1, 2025 3:18 PM Generated / updated the Arzopa tags for my photos in Digikam and refreshed the Digital frame. Need to document this setup better for my future-self. May 23, 2024 5:45 PM Used the spare RPI3 I salvaged from the NCP migration and made a decent digital photo frame. Ever since I consolidated all my photos, I’ve been wanting to setup a digital frame that would take us back in time on command. Some version of ‘On this day’ – but for photos. I think I have a solution that is close to what I had in mind. The photos are currently on a USB drive synced from my Nextcloud server via a cron job. I still need to work out how I choose what photos get displayed when. But so far, I am pretty happy with how this has turned out. </summary>
-
- 
-
-
-
-
-
-
-
-
-
-<content type="html"><![CDATA[<p><article class="timeline-entry">
-
-  <div class="timeline-date">
-
-    <time>
-      December 5, 2025
-    </time>
-
-    
-      <span>4:22 PM</span>
-    
-
-  </div>
-
-  <div class="timeline-rail">
-    <span class="timeline-dot"></span>
-  </div>
-
-  <div class="timeline-content">
-
-    Tom’s post nudged me to revive my Digital photo frame that I set up last year. Turned it on this morning and it lit up like it was setup a minute ago. Love it! Took me a minute though to figure out how I’d initially set it up since I missed documenting it then. So here’s a quick note for posterity&hellip; <a href="https://srikanthperinkulam.com/2025/12/05/arzopa/">Arzopa!</a>
-
-  </div>
-
-</article>
-
-<article class="timeline-entry">
-
-  <div class="timeline-date">
-
-    <time>
-      December 1, 2025
-    </time>
-
-    
-      <span>3:18 PM</span>
-    
-
-  </div>
-
-  <div class="timeline-rail">
-    <span class="timeline-dot"></span>
-  </div>
-
-  <div class="timeline-content">
-
-    Generated / updated the Arzopa tags for my photos in Digikam and refreshed the Digital frame. Need to document this setup better for my future-self.
-
-  </div>
-
-</article>
-
-<article class="timeline-entry">
-
-  <div class="timeline-date">
-
-    <time>
-      May 23, 2024
-    </time>
-
-    
-      <span>5:45 PM</span>
-    
-
-  </div>
-
-  <div class="timeline-rail">
-    <span class="timeline-dot"></span>
-  </div>
-
-  <div class="timeline-content">
-
-    Used the spare RPI3 I salvaged from the NCP migration and made a decent digital photo frame. Ever since I consolidated all my photos, I’ve been wanting to setup a digital frame that would take us back in time on command. Some version of ‘On this day’ – but for photos. I think I have a solution that is close to what I had in mind. The photos are currently on a USB drive synced from my Nextcloud server via a cron job. I still need to work out how I choose what photos get displayed when. But so far, I am pretty happy with how this has turned out.
-
-  </div>
-
-</article>
- <a href="https://srikanthperinkulam.com/projects/digital-display/#note-1">🔗</a></p>]]></content>
 
 </entry>
 
